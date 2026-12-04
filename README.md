@@ -35,12 +35,14 @@ it records how it was checked.
 
 [Explore the skills](https://github.com/git-sparrow/skills)
 
-## Certification
+## Certifications
 
+<a href="https://www.credly.com/badges/5985663a-6793-4c53-9638-cc1d7fb845a2/public_url"><img src="claude-certified-architect-professional.png" alt="Claude Certified Architect – Professional badge" width="100" height="100"></a>
 <a href="https://www.credly.com/badges/4b5529d1-2977-4971-8e95-aa11521a25fb/public_url"><img src="claude-certified-architect-foundations.png" alt="Claude Certified Architect – Foundations badge" width="100" height="100"></a>
 
-[Claude Certified Architect – Foundations](https://www.credly.com/badges/4b5529d1-2977-4971-8e95-aa11521a25fb/public_url),
-Anthropic, November 2026.
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/5985663a-6793-4c53-9638-cc1d7fb845a2/public_url), Anthropic, December 2026.
+- [Claude Certified Architect – Foundations](https://www.credly.com/badges/4b5529d1-2977-4971-8e95-aa11521a25fb/public_url),
+  Anthropic, November 2026.
 
 ## Contact
 
