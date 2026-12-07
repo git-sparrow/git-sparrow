@@ -11,9 +11,8 @@ architecture and led migration work. The rebuilt app launched after I left.
 
 ## Kavtsya
 
-A multi-café loyalty platform for the Ukrainian market, built solo in my free time during
-military service. The API is in production and the iOS build is in TestFlight; not yet in
-the stores.
+A multi-café loyalty platform for the Ukrainian market, built solo in my free time. The
+API is in production and the iOS build is in TestFlight; not yet in the stores.
 
 React Native and Expo client, Hono API on Node.js, PostgreSQL with raw SQL, and an
 AI coffee-fortune feature using Claude. I build it with Claude Code and Codex as coding
