@@ -16,14 +16,13 @@ API is in production and the iOS build is in TestFlight; not yet in the stores.
 
 React Native and Expo client, Hono API on Node.js, PostgreSQL with raw SQL, and an
 AI coffee-fortune feature using Claude. I build it with Claude Code and Codex as coding
-agents; I review, test and document every change, and the repo has 20 architecture
-decision records. Three of them:
+agents; I review, test and document every change. The repository is private; it holds 20
+architecture decision records, among them:
 
-- [Зернятко (loyalty bean) balance is a derived event ledger, not a mutable counter](https://github.com/git-sparrow/kavtsya/blob/main/docs/adr/0010-event-ledger-balance-derived.md)
-- [Dynamic QR code — rotating signed token](https://github.com/git-sparrow/kavtsya/blob/main/docs/adr/0006-dynamic-qr-code.md)
-- [Data fetching: one hand-rolled hook, not a query library](https://github.com/git-sparrow/kavtsya/blob/main/docs/adr/0016-hand-rolled-data-fetching.md)
+- Зернятко (loyalty bean) balance is a derived event ledger, not a mutable counter
+- Dynamic QR code — rotating signed token
+- Data fetching: one hand-rolled hook, not a query library
 
-[Explore the repository](https://github.com/git-sparrow/kavtsya) ·
 [Product site (Ukrainian)](https://kavtsya.com/)
 
 ## Agent skills
